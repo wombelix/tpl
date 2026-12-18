@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2025 Dominik Wombacher <dominik@wombacher.cc>
+# SPDX-FileCopyrightText: 2025-2026 Dominik Wombacher <dominik@wombacher.cc>
 #
 # SPDX-License-Identifier: CC0-1.0
 
@@ -46,7 +46,8 @@ repos:
   #-   repo: https://github.com/golangci/golangci-lint
   #    rev: v2.15.0
   #    hooks:
-  #    -   id: golangci-lint
+  #    -   id: golangci-lint-full
+  #        args: [--new-from-merge-base=origin/main]
   #    -   id: golangci-lint-fmt
   #    -   id: golangci-lint-config-verify
   # AWS Cloudformation
