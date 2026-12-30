@@ -100,6 +100,14 @@ repos:
   #  rev: v6.0.0
   #  hooks:
   #    - id: check-xml
+  # Biome (TypeScript, CSS and JSON linter and formatter)
+  #- repo: https://github.com/biomejs/pre-commit
+  #  rev: v2.6.12
+  #  hooks:
+  #    - id: biome-check
+  #      # The Node download of pre-commit fails, use the installed one
+  #      language_version: system
+  #      files: \.(ts|css|json)$
   # Renovate
   - repo: https://github.com/renovatebot/pre-commit-hooks
     rev: 45.57.0
