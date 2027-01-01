@@ -18,10 +18,5 @@
       matchUpdateTypes: ['minor', 'patch', 'digest'],
       automerge: true,
     },
-    {
-      // Own reusable workflows follow main
-      matchDepNames: ['wombelix/build-helper-scripts'],
-      pinDigests: false,
-    },
   ],
 }
